@@ -1,0 +1,30 @@
+# Environment & local config
+.env
+config.php
+config.ini
+
+# Vendor libraries (excluded to keep repo slim)
+vendors/
+vendor/
+tcpdf/
+node_modules/
+
+# Uploads / private data
+uploads/
+employees/
+efiles/
+efiles_cgs/
+efiles_comm/
+
+# Logs / temp / OS files
+*.log
+*.bak
+*.tmp
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
